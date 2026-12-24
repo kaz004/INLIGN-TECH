@@ -1,7 +1,9 @@
-# Inlign Tech
+# Inlighn Tech
 
-A one-page site for a technology training company: animated hero, programs, a certificate-check
-section, contact details and a Spline 3D scene. It is front end only.
+![Four internship programmes compared on a week-by-week calendar](docs/screenshot.jpg)
+
+A one-page demo site for tech internship programmes. Every programme is drawn on one calendar, one square
+per week, so you can compare them at a glance. The forms are not connected to anything.
 
 ## Run it
 
@@ -15,8 +17,7 @@ Requires Node.js 20.19+.
 
 ## Built with
 
-Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS 3, shadcn/ui, Radix UI, Framer Motion
-and Spline.
+Next.js 15 (App Router), React 19, TypeScript and Tailwind CSS 3.
 
 ## Licence
 
